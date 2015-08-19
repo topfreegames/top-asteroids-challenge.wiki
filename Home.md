@@ -67,7 +67,8 @@ O participante será desqualificado se o bot:
 * Manipular prioridade do processo
 * Utilizar qualquer tipo de conexão (fora a interface disponibilizada)
 * Montar time com outro bot
-* Utilizar má fé para adquirir vantagem
+* Possuir código indecifrável ou mal escrito
+* Utilizar má fé para adquirir qualquer vantagem
 
 ## Manual Gameplay
 
