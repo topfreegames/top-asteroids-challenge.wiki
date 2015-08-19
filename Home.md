@@ -216,7 +216,7 @@ Utilize GameState->log(mensagem) para mostrar mensagens de log dentro da partida
 
 O processo de submissão será feito através de um repositório privado criado para cada participante. Para obter tal repositório é necessário enviar um e-mail para: desafio@tfgco.com
 
-Seu repositório deve possuir a versão final do fonte de seu bot no dia 7/9.
+Seu repositório deve possuir a versão final de seu bot, com de todos (e somente só) os fontes necessários para roda-lo, bem como instruções de compilação, até dia 7/9.
 
 ## Premiação
 
