@@ -214,6 +214,5 @@ O vencedor da final da competição vai ganhar 1 iPad!
 
 ## Contato
 
-Se encontrar problema, tiver dúvidas ou sugestões, entre em contato através do grupo: desafio@tfgco.com
+Se encontrar problema, tiver dúvidas ou sugestões, entre em contato através do e-mail: desafio@tfgco.com
 
-Além disso, fique atento a possíveis threads iniciadas aqui: https://github.com/pzucco/top-asteroids-challenge/issues 
