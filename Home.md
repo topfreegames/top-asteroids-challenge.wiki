@@ -30,7 +30,7 @@ O pacote inicial contem os executáveis do jogo para Windows, OSX e Linux, e a p
 
 ## Gameplay
 
-Vence a IA que obtiver mais Kills acumulados durante uma série de partidas.
+Vence a IA que obtiver mais Pontos acumulados durante uma série de partidas. Pontos são obtidos ao destruir outras naves, ou perdidos ao morrer para um asteroid.
 
 ## Campeonato
 
