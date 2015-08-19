@@ -209,7 +209,7 @@ Para instalar o bot, execute o jogo e através do menu "Install New Bot" configu
 **ATENÇÃO:**
 _A interface utiliza os pipes std:in, std:out e std:err para realizar a comunicação. Portanto, qualquer  chamada que os utilize pode ocasionar causar erros (puts, System.out, cout, etc...)._
 
-Utilize GameState.log(mensagem) para mostrar mensagens de log dentro da partida.
+Utilize GameState->log(mensagem) para mostrar mensagens de log dentro da partida.
 
 
 ## Submissão
