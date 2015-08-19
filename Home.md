@@ -3,17 +3,19 @@
 
 # Table of Contents
 1. [Sobre Top Asteroids](## Sobre Top Asteroids)
-2. [Regras Gameplay](## Regras Gameplay)
-3. [Regras Campeonato](## Regras Campeonato)
-4. [Regras Técnicas](## Regras Técnicas)
-5. [Manual Gameplay](## Manual Gameplay)
-6. [Como Participar](## Como Participar)
+2. [Gameplay](## Gameplay)
+3. [Campeonato](## Campeonato)
+4. [Gameplay](## Manual Gameplay)
+5. [Como Participar](## Como Participar)
+6. [Regras](## Regras)
+7. [Manual Gameplay](## Manual Gameplay)
 7. [Manual Técnico](## Manual Técnico)
 8. [Instruções Python](## Instruções Python)
 9. [Instruções Java](## Instruções Java)
 10. [Instruções C++](## Instruções C++)
 11. [Submissão](## Submissão)
 12. [Premiação](## Premiação)
+13. [Contato](## Contato)
 
 
 ## Sobre Top Asteroids
@@ -26,11 +28,11 @@ O repositório com o pacote inicial do participante encontra-se aqui: https://gi
 
 O pacote inicial contem os executáveis do jogo para Windows, OSX e Linux, e a pasta "Bots" onde se encontra a interface para programação dos bots. 
 
-## Regras Gameplay
+## Gameplay
 
 Vence a IA que obtiver mais Kills acumulados durante uma série de partidas.
 
-## Regras Campeonato
+## Campeonato
 
 Ocorrerá um campeonato com premiação de um iPad. O participante enviará um bot seu para competir contra os de outros participantes em um sistema de eliminatórias.
 
@@ -40,9 +42,9 @@ A cada fase os vencedores da fase anterior competirão entre si, seguindo um sis
 
 ## Como Participar
 
-Dê "watch" no repositório (para receber feed de notícias ou enviar perguntas), baixe o repositório, programe seu bot utilizando o jogo para testa-lo, e finalmente envie os fontes até a data limite de submissão, seguindo todas as regras.
+Dê "watch" neste repositório (para receber feed de notícias ou enviar perguntas), baixe o repositório, programe seu bot utilizando o jogo para testa-lo, e finalmente envie os fontes até a data limite de submissão, seguindo todas as regras.
 
-## Regras Técnicas
+## Regras
 
 * O participante tem a opção de escolher uma das 3 linguagens fornecidas
 * O participante pode incluir novos fontes se julgar necessário
@@ -67,7 +69,7 @@ O canhão da nave somente atira para frente. Possui 3 niveis de charge, onde qua
 
 ![](http://i58.tinypic.com/2ch897d.jpg)
     
-## Constantes Globais
+**Constantes Globais**
 
 Pode se considerar o movimento da nave como inercial, sem atrito e com colisões elasticas. Nesta tabela estão listados as constantes de gameplay:
 
@@ -209,3 +211,9 @@ Envie um email com arquivo contendo o código-fonte do seu bot, junto com instru
 ## Premiação
 
 O vencedor da final da competição vai ganhar 1 iPad!
+
+## Contato
+
+Se encontrar problema, tiver dúvidas ou sugestões, entre em contato através do grupo: desafio@tfgco.com
+
+Além disso, fique atento a possíveis threads iniciadas aqui: https://github.com/pzucco/top-asteroids-challenge/issues 
