@@ -24,7 +24,7 @@ Top Asteroids é uma competição de Bots (ou IAs) promovida pela Top Free Games
 
 O jogo utilizado no campeonato será uma adaptação com batalha do clássico Asteroids, desenhado para fornecer gameplay competitivo e interessante para os bots.
 
-O repositório com o pacote inicial do participante encontra-se aqui: https://github.com/pzucco/top-asteroids-challenge
+O repositório com o pacote inicial do participante encontra-se aqui: https://github.com/topfreegames/top-asteroids-challenge
 
 O pacote inicial contem os executáveis do jogo para Windows, OSX e Linux, e a pasta "Bots" onde se encontra a interface para programação dos bots. 
 
