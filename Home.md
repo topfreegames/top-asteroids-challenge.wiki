@@ -44,7 +44,7 @@ A cada fase os vencedores da fase anterior competirão entre si, seguindo um sis
 
 * Inscreva-se no campeonato enviando um e-mail para: desafio@tfgco.com
 
-* Dê "watch" este repositório (para receber feed de notícias ou enviar perguntas)
+* Dê "watch" neste repositório
 
 * Baixe este repositório, programe seu bot utilizando o jogo para testa-lo
 
