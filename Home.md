@@ -42,7 +42,15 @@ A cada fase os vencedores da fase anterior competirão entre si, seguindo um sis
 
 ## Como Participar
 
-Dê "watch" neste repositório (para receber feed de notícias ou enviar perguntas), baixe o repositório, programe seu bot utilizando o jogo para testa-lo, e finalmente envie os fontes até a data limite de submissão, seguindo todas as regras.
+* Inscreva-se no campeonato enviando um e-mail para: desafio@tfgco.com
+
+* Dê "watch" este repositório (para receber feed de notícias ou enviar perguntas)
+
+* Baixe este repositório, programe seu bot utilizando o jogo para testa-lo
+
+* Faça sua submissão dos fontes através do repositório privado que forneceremos
+
+* Atente a data limite de submissão e todas as regras
 
 ## Regras
 
@@ -206,7 +214,9 @@ Utilize GameState.log(mensagem) para mostrar mensagens de log dentro da partida.
 
 ## Submissão
 
-Envie um email com arquivo contendo o código-fonte do seu bot, junto com instruções de compilação para desafio@tfgco.com até o dia 7/9!
+O processo de submissão será feito através de um repositório privado criado para cada participante. Para obter tal repositório é necessário enviar um e-mail para: desafio@tfgco.com
+
+Seu repositório deve possuir a versão final do fonte de seu bot no dia 7/9.
 
 ## Premiação
 
@@ -217,4 +227,3 @@ O vencedor da final da competição vai ganhar 1 iPad!
 Se encontrar problema, tiver dúvidas ou sugestões, entre em contato através do e-mail: desafio@tfgco.com
 
 Saiba mais sobre a TFG: www.tfgco.com
-
