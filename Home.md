@@ -46,11 +46,13 @@ A cada fase os vencedores da fase anterior competirão entre si, seguindo um sis
 
 * Inscreva-se no campeonato enviando um e-mail para: desafio@tfgco.com
 
-* Dê "watch" e baixe este [repositório] (https://github.com/topfreegames/top-asteroids-challenge) (pacote inicial)
+* [Dê watch neste repositório] (https://github.com/topfreegames/top-asteroids-challenge/subscription)
+
+* [Clone este repositório git] (https://github.com/topfreegames/top-asteroids-challenge) (pacote inicial) . _Ou Baixe [este zip] (https://github.com/topfreegames/top-asteroids-challenge/archive/master.zip), mas fique atento a atualizações_
 
 * Programe seu bot utilizando a interface e os exemplos fornecidos. Use o jogo para testa-lo
 
-* Faça sua submissão dos fontes através do repositório privado que forneceremos
+* Faça sua submissão dos fontes
 
 * Atente a data limite de submissão e todas as regras
 
