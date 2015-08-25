@@ -46,13 +46,13 @@ A cada fase os vencedores da fase anterior competirão entre si, seguindo um sis
 
 * Inscreva-se no campeonato enviando um e-mail para: desafio@tfgco.com
 
-* [Dê watch neste repositório] (https://github.com/topfreegames/top-asteroids-challenge/subscription)
+* Dê [watch neste repositório] (https://github.com/topfreegames/top-asteroids-challenge/subscription) para receber possíveis notícias.
 
-* [Clone este repositório git] (https://github.com/topfreegames/top-asteroids-challenge) (pacote inicial) . _Ou Baixe [este zip] (https://github.com/topfreegames/top-asteroids-challenge/archive/master.zip), mas fique atento a atualizações_
+* Clone [este repositório git] (https://github.com/topfreegames/top-asteroids-challenge) (pacote inicial) ou baixe [este zip] (https://github.com/topfreegames/top-asteroids-challenge/archive/master.zip) contendo a última versão. Fique atento a atualizações
 
 * Programe seu bot utilizando a interface e os exemplos fornecidos. Use o jogo para testa-lo
 
-* Faça sua submissão dos fontes pelo e-mail: desafio@tfgco.com
+* Faça sua submissão pelo e-mail: desafio@tfgco.com
 
 * Atente a data limite de submissão e todas as regras
 
@@ -220,7 +220,7 @@ Utilize GameState->log(mensagem) para mostrar mensagens de log dentro da partida
 
 Faça a submissão do seu bot enviando um e-mail para desafio@tfgco.com anexando todos os fontes necessários para roda-lo e instruções de compilação, até dia 7/9.
 
-Só aceitaremos um envio por candidato portanto lembre-se de testa-lo bem antes do enviar o e-mail. Serão aceitos mais envios somente em casos excepcionais.
+Só aceitaremos um envio por candidato portanto lembre-se de testa-lo bem antes do enviar o e-mail. Serão aceitos outros envios somente em casos excepcionais.
 
 ## Premiação
 
