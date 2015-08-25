@@ -216,10 +216,11 @@ _A interface utiliza os pipes std:in, std:out e std:err para realizar a comunica
 
 Utilize GameState->log(mensagem) para mostrar mensagens de log dentro da partida.
 
-
 ## Submissão
 
-Depois de finalizado e testado, faça a submissão do seu bot enviando um e-mail para desafio@tfgco.com anexando todos os fontes necessários para roda-lo e instruções de compilação, até dia 7/9.
+Faça a submissão do seu bot enviando um e-mail para desafio@tfgco.com anexando todos os fontes necessários para roda-lo e instruções de compilação, até dia 7/9.
+
+Só aceitaremos um envio por candidato portanto lembre-se de testa-lo bem antes do enviar o e-mail. Serão aceitos mais envios somente em casos excepcionais.
 
 ## Premiação
 
