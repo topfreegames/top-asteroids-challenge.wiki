@@ -52,7 +52,7 @@ A cada fase os vencedores da fase anterior competirão entre si, seguindo um sis
 
 * Programe seu bot utilizando a interface e os exemplos fornecidos. Use o jogo para testa-lo
 
-* Faça sua submissão dos fontes
+* Faça sua submissão dos fontes pelo e-mail: desafio@tfgco.com
 
 * Atente a data limite de submissão e todas as regras
 
@@ -219,9 +219,7 @@ Utilize GameState->log(mensagem) para mostrar mensagens de log dentro da partida
 
 ## Submissão
 
-O processo de submissão será feito através de um repositório privado criado para cada participante. Para obter tal repositório é necessário enviar um e-mail para: desafio@tfgco.com
-
-Seu repositório deve possuir a versão final de seu bot, com todos (e somente só) os fontes necessários para roda-lo, bem como instruções de compilação, até dia 7/9.
+Depois de finalizado e testado, faça a submissão do seu bot enviando um e-mail para desafio@tfgco.com anexando todos os fontes necessários para roda-lo e instruções de compilação, até dia 7/9.
 
 ## Premiação
 
