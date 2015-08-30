@@ -205,7 +205,9 @@ Os fontes para compilação encontram-se em "Bots/cpp/StupidBot/StupidBot". Util
 
 É permitida a alteração dos fontes "bot_interface.x" e "BotBase.x" se julgar necessário.
 
-De maneira geral a classe BotBase deve ser extendida e o método Process() implementado. Informações referentes a nave do bot encontram-se no atributo *myShip. Para configurar a ação utilizando-se dos atributos thurst, sideThrustFront, sideThrustBack, shoot.
+De maneira geral a classe BotBase deve ser extendida e o método Process() implementado. Informações referentes a nave do bot encontram-se no atributo *myShip.
+
+Para configurar a ação utilize os atributos thurst, sideThrustFront, sideThrustBack, shoot.
 
 Lembre-se de alterar o main.cpp para carregar sua classe antes de compilar.
 
