@@ -201,13 +201,13 @@ Utilize GameState.log(mensagem) para mostrar mensagens de log dentro da partida.
 
 ## Instruções C++
 
-Utilize o projeto (da IDE Mono Developer) localizado em "Bots/cpp/StupidBot/StupidBot.sln" como exemplo para implementar seu bot. Outros compilers como (Visual Studio e Xcode) podem ser utilizados.
+Os fontes para compilação encontram-se em "Bots/cpp/StupidBot/StupidBot". Utilize sua IDE favorita para montar o projeto.
 
 É permitida a alteração dos fontes "bot_interface.x" e "BotBase.x" se julgar necessário.
 
 De maneira geral a classe BotBase deve ser extendida e o método Process() implementado. Informações referentes a nave do bot encontram-se no atributo *myShip. Para configurar a ação utilizando-se dos atributos thurst, sideThrustFront, sideThrustBack, shoot.
 
-Altere o main.cpp para carregar sua classe e utilize "Build All" para compilar.
+Lembre-se de alterar o main.cpp para carregar sua classe antes de compilar.
 
 Para instalar o bot, execute o jogo e através do menu "Install New Bot" configure o parametro comando "./caminho/ate/executavel"
 
