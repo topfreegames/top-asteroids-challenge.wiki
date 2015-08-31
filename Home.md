@@ -220,7 +220,7 @@ Utilize GameState->log(mensagem) para mostrar mensagens de log dentro da partida
 
 ## Submissão
 
-Faça a submissão do seu bot enviando um e-mail para desafio@tfgco.com anexando todos os fontes necessários para roda-lo e instruções de compilação, até dia 7/9.
+Faça a submissão do seu bot enviando um e-mail para desafio@tfgco.com anexando todos os fontes necessários para roda-lo e instruções de compilação, até dia 21/9.
 
 Só aceitaremos um envio por candidato portanto lembre-se de testa-lo bem antes do enviar o e-mail. Serão aceitos outros envios somente em casos excepcionais.
 
