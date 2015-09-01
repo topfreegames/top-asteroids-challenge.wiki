@@ -22,6 +22,8 @@
 
 ## Sobre Top Asteroids
 
+[![Video de Divulgação](http://img.youtube.com/vi/v6_QOcy6lmM/0.jpg)](https://www.youtube.com/watch?v=v6_QOcy6lmM "Video de Divulgação")
+
 Top Asteroids é uma competição de Bots (ou IAs) promovida pela Top Free Games, na qual os participantes enviarão seus algoritmos para competir entre si.
 
 O jogo utilizado no campeonato será uma adaptação com batalha do clássico Asteroids, desenhado para fornecer gameplay competitivo e interessante para os bots.
