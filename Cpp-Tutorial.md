@@ -12,7 +12,7 @@ Depois de instalado, selecione o GNU Compiler como compilador.
 
 Crie um projeto vazio de C++ na pasta Bots/cpp/StupidBot.
 
-Adicione todos fontes encontrados em "Bots/cpp/StupidBot/StupidBot" no projeto, substituindo o "main.cpp" . Recomendamos adicionar os arquivos como "link".
+Adicione todos fontes encontrados em "Bots/cpp/StupidBot/StupidBot" no projeto, substituindo o "main.cpp" . Recomendamos adicionar os arquivos como link.
 
 ### Etapa 3 -> Teste
 
