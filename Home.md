@@ -1,6 +1,9 @@
 
 # Top Asteroids AI Challenge 
 
+** ATENÇÃO: NOVA DATA DE SUBMISSÃO: 21/09 **
+
+
 # Table of Contents
 1. [Sobre Top Asteroids](## Sobre Top Asteroids)
 2. [Gameplay](## Gameplay)
@@ -18,9 +21,6 @@
 13. [Contato](## Contato)
 
 ## Sobre Top Asteroids
-
-
-[![Video de Divulgação](http://img.youtube.com/vi/v6_QOcy6lmM/0.jpg)](https://www.youtube.com/watch?v=v6_QOcy6lmM "Video de Divulgação")
 
 Top Asteroids é uma competição de Bots (ou IAs) promovida pela Top Free Games, na qual os participantes enviarão seus algoritmos para competir entre si.
 
