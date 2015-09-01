@@ -12,7 +12,7 @@ Depois de instalado, selecione o GNU Compiler como compilador.
 
 Crie um projeto vazio de C++ na pasta Bots/cpp/StupidBot.
 
-Adicione todos fontes encontrados em Bots/cpp/StupidBot/StupidBot no projeto, substituindo o "main.cpp" .
+Adicione todos fontes encontrados em "Bots/cpp/StupidBot/StupidBot" no projeto, substituindo o "main.cpp" .
 
 ### Etapa 3 -> Teste
 
@@ -20,8 +20,12 @@ Dê "Build All" e rode o projeto. Se tudo der certo um console deve abrir e info
 
 ### Etapa 4 -> Instalação do Bot
 
-Depois de fazer a build do bot, rode o jogo e instale o bot. O parâmetro "command" deve informar o caminho até o executável gerado pela build. O parametro "arguments" deve ficar vazio.
+Depois de fazer a build do bot, rode o jogo e clique para instalar um novo bot.
 
-Finalmente, adicione o bot a partida e veja-o funcionar.
+Configure o parâmetro "command" com o caminho até o executável gerado pela build. Se você criou o projeto dentro de "Bots/StupidBot", pode utilizar o caminho relativo (exemplo: "Bots/StupidBog/bin/StupidBot.exe") .
+
+O parametro "arguments" deve ficar vazio.
+
+Finalmente, adicione o bot a partida, dê play e veja-o funcionar.
 
 
