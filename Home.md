@@ -16,9 +16,10 @@
 8. [Instruções Python](## Instruções Python)
 9. [Instruções Java](## Instruções Java)
 10. [Instruções C++](## Instruções C++)
-11. [Submissão](## Submissão)
-12. [Premiação](## Premiação)
-13. [Contato](## Contato)
+11. [Built-ins](## Built-ins)
+12. [Submissão](## Submissão)
+13. [Premiação](## Premiação)
+14. [Contato](## Contato)
 
 ## Sobre Top Asteroids
 
@@ -182,7 +183,7 @@ Para instalar o bot, execute o jogo e através do menu "Install New Bot" configu
 **ATENÇÃO:**
 _A interface utiliza os pipes std:in, std:out e std:err para realizar a comunicação. Portanto, qualquer  chamada que os utilize pode ocasionar causar erros (puts, System.out, cout, etc...)._
 
-Utilize GameState.log(mensagem) para mostrar mensagens de log dentro da partida.
+Utilize GameState.log(mensagem) para mostrar mensagens de log dentro da partida. Todos logs gerados podem ser vistos na pasta Logs.
 
 ## Instruções Java
 
@@ -199,7 +200,7 @@ Para instalar o bot, execute o jogo e através do menu "Install New Bot" configu
 **ATENÇÃO:**
 _A interface utiliza os pipes std:in, std:out e std:err para realizar a comunicação. Portanto, qualquer  chamada que os utilize pode ocasionar causar erros (puts, System.out, cout, etc...)._
 
-Utilize GameState.log(mensagem) para mostrar mensagens de log dentro da partida.
+Utilize GameState.log(mensagem) para mostrar mensagens de log dentro da partida. Todos logs gerados podem ser vistos na pasta Logs.
 
 ## Instruções C++
 
@@ -218,7 +219,13 @@ Para instalar o bot, execute o jogo e através do menu "Install New Bot" configu
 **ATENÇÃO:**
 _A interface utiliza os pipes std:in, std:out e std:err para realizar a comunicação. Portanto, qualquer  chamada que os utilize pode ocasionar causar erros (puts, System.out, cout, etc...)._
 
-Utilize GameState->log(mensagem) para mostrar mensagens de log dentro da partida.
+Utilize GameState->log(mensagem) para mostrar mensagens de log dentro da partida. Todos logs gerados podem ser vistos na pasta Logs.
+
+## Built-ins
+
+Além das interfaces para programação dos bots, o jogo fornece 3 IAs built-ins para o participante testar seus algoritmos.
+
+O easy somente mira no adversário mais próximo e atira. O average faz o mesmo enquanto desvia de ameaças. Já o "Human Bot" permite que o jogador controle a nave com AWSD + ESPAÇO .
 
 ## Submissão
 
