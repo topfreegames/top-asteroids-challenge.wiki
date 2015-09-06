@@ -8,7 +8,7 @@
 1. [Sobre Top Asteroids](## Sobre Top Asteroids)
 2. [Gameplay](## Gameplay)
 3. [Campeonato](## Campeonato)
-4. [Gameplay](## Manual Gameplay)
+4. [Manual Gameplay](## Manual Gameplay)
 5. [Como Participar](## Como Participar)
 6. [Regras](## Regras)
 7. [Manual Gameplay](## Manual Gameplay)
