@@ -4,7 +4,7 @@
 ** ATENÇÃO: NOVA DATA DE SUBMISSÃO: 21/09 **
 
 
-# Table of Contents
+## Table of Contents
 1. [Sobre Top Asteroids](## Sobre Top Asteroids)
 2. [Gameplay](## Gameplay)
 3. [Campeonato](## Campeonato)
