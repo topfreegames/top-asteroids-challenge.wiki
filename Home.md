@@ -225,7 +225,7 @@ Utilize GameState->log(mensagem) para mostrar mensagens de log dentro da partida
 
 Além das interfaces para programação dos bots, o jogo fornece 3 IAs built-ins para o participante testar seus algoritmos.
 
-O easy somente mira no adversário mais próximo e atira. O average faz o mesmo enquanto desvia de ameaças. Já o "Human Bot" permite que o jogador controle a nave com AWSD + ESPAÇO .
+O easy somente mira no adversário mais próximo e atira. O average faz o mesmo enquanto desvia de ameaças. Já o "Human Bot" permite que o _espectador humano_ controle a nave com AWSD + ESPAÇO .
 
 ## Submissão
 
