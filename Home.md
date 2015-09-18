@@ -1,7 +1,15 @@
 
 # Top Asteroids AI Challenge 
 
-** ATENÇÃO: NOVA DATA DE SUBMISSÃO: 21/09 **
+**ATENÇÃO TODOS INTERESSADOS**
+
+1. A data final de submissão dos bots agora é dia 28/09 - Uma semana a mais! 
+
+2. No dia 23/09 vamos rodar uma prévia **com os bots enviados até dia 22/09** - Assim você poderá testar seu bot contra outros oponentes num amistoso e garantir que nada saia errado na submissão final.
+
+3. Para participar, envie um email para desafio@tfgco.com
+
+4. MESMO QUE VOCÊ NÃO TENHA O BOT PRONTO, É NECESSÁRIO ENVIAR UM E-MAIL COM A CONFIRMAÇÃO DE PARTICIPAÇÃO ATÉ A DATA LIMITE DE 24/09.
 
 
 ## Table of Contents
@@ -228,7 +236,7 @@ O easy somente mira no adversário mais próximo e atira. O average faz o mesmo 
 
 ## Submissão
 
-Faça a submissão do seu bot enviando um e-mail para desafio@tfgco.com anexando todos os fontes necessários para roda-lo e instruções de compilação, até dia 21/9.
+Faça a submissão do seu bot enviando um e-mail para desafio@tfgco.com anexando todos os fontes necessários para roda-lo e instruções de compilação, até dia 28/9.
 
 Só aceitaremos um envio por candidato portanto lembre-se de testa-lo bem antes do enviar o e-mail. Serão aceitos outros envios somente em casos excepcionais.
 
