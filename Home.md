@@ -1,17 +1,4 @@
 
-# Top Asteroids AI Challenge 
-
-**ATENÇÃO TODOS INTERESSADOS**
-
-1. A data final de submissão dos bots agora é dia 28/09 - Uma semana a mais! 
-
-2. No dia 23/09 vamos rodar uma prévia **com os bots enviados até dia 22/09** - Assim você poderá testar seu bot contra outros oponentes num amistoso e garantir que nada saia errado na submissão final.
-
-3. Para participar, envie um email para desafio@tfgco.com
-
-4. MESMO QUE VOCÊ NÃO TENHA O BOT PRONTO, É NECESSÁRIO ENVIAR UM E-MAIL COM A CONFIRMAÇÃO DE PARTICIPAÇÃO ATÉ A DATA LIMITE DE 24/09.
-
-
 ## Table of Contents
 1. [Sobre Top Asteroids](## Sobre Top Asteroids)
 2. [Gameplay](## Gameplay)
