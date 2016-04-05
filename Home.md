@@ -43,11 +43,11 @@ A cada fase os vencedores da fase anterior competirão entre si, seguindo um sis
 
 * Inscreva-se no campeonato enviando um e-mail para: desafio@tfgco.com
 
-* Dê [watch neste repositório] (https://github.com/topfreegames/top-asteroids-challenge/subscription) para receber possíveis notícias.
+* Dê [watch neste repositório] (https://github.com/topfreegames/top-asteroids-challenge/subscription) para receber possíveis notícias e atualizações.
 
-* Clone [este repositório git] (https://github.com/topfreegames/top-asteroids-challenge) (pacote inicial) ou baixe [este zip] (https://github.com/topfreegames/top-asteroids-challenge/archive/master.zip) contendo a última versão. Fique atento a atualizações
+* Clone [este repositório git] (https://github.com/topfreegames/top-asteroids-challenge) (pacote inicial) ou baixe [este zip] (https://github.com/topfreegames/top-asteroids-challenge/archive/master.zip) contendo a última versão. **Fique atento a atualizações**
 
-* Programe seu bot utilizando a interface e os exemplos fornecidos. Use o jogo para testa-lo
+* Veja o Manual de Gameplay abaixo. Programe seu bot utilizando a interface e exemplos fornecidos no pacote inicial. Use o jogo para testa-lo
 
 * Faça sua submissão pelo e-mail: desafio@tfgco.com
 
@@ -57,7 +57,7 @@ A cada fase os vencedores da fase anterior competirão entre si, seguindo um sis
 
 * O participante tem a opção de escolher uma das 3 linguagens fornecidas
 * O participante pode incluir novos fontes se julgar necessário
-* Para participar, o participante deverá enviar todos fontes necessários para compilar seu, bot junto com instruções de como fazer, até a data limite.
+* Para participar, o participante deverá enviar todos fontes necessários para compilar seu bot junto com instruções de como o fazer, até a data limite.
 
 O participante será desqualificado se o bot:
 * Demorar mais de 30 ticks para responder
