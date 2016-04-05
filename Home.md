@@ -33,7 +33,7 @@ Vence a IA que obtiver mais Pontos acumulados durante uma série de partidas. Po
 
 ## Campeonato
 
-Ocorrerá um campeonato com premiação de um iPad. O participante enviará um bot seu para competir contra os de outros participantes em um sistema de eliminatórias.
+Ocorrerá um campeonato com premiação de iPads para os primeiros lugares. O participante enviará um bot seu para competir contra os de outros participantes em um sistema de eliminatórias.
 
 Os participantes serão divididos em grupos de até 8 competidores, com os quais serão realizadas pelo menos 3 rodadas para decidir quais bots avançam de fase.
 
@@ -41,7 +41,7 @@ A cada fase os vencedores da fase anterior competirão entre si, seguindo um sis
 
 ## Como Participar
 
-* Inscreva-se no campeonato enviando um e-mail para: desafio@tfgco.com
+* Inscreva-se no campeonato pelo site: www.tfgco.com/challenge
 
 * Dê [watch neste repositório] (https://github.com/topfreegames/top-asteroids-challenge/subscription) para receber possíveis notícias e atualizações.
 
@@ -49,7 +49,7 @@ A cada fase os vencedores da fase anterior competirão entre si, seguindo um sis
 
 * Veja o Manual de Gameplay abaixo. Programe seu bot utilizando a interface e exemplos fornecidos no pacote inicial. Use o jogo para testa-lo
 
-* Faça sua submissão pelo e-mail: desafio@tfgco.com
+* Faça sua submissão pelo e-mail: challenge@tfgco.com até 25/04/2016 às 23H59
 
 * Atente a data limite de submissão e todas as regras
 
@@ -73,7 +73,7 @@ O participante será desqualificado se o bot:
 
 ## Manual Gameplay
 
-O controle da nave é feito por meio dos thrusters. O Main Thruster é mais potente que faz o movemento pra frente e para traz. Os Side Thrusters servem para rotação quando em sentidos alternados e para movimento lateral quando no mesmo sentido. 
+O controle da nave é feito por meio dos thrusters. O Main Thruster é mais potente que faz o movimento pra frente e para traz. Os Side Thrusters servem para rotação quando em sentidos alternados e para movimento lateral quando no mesmo sentido. 
 
 O canhão da nave somente atira para frente. Possui 3 niveis de charge, onde quanto mais potente mais rapido. 
 
@@ -223,16 +223,17 @@ O easy somente mira no adversário mais próximo e atira. O average faz o mesmo 
 
 ## Submissão
 
-Faça a submissão do seu bot enviando um e-mail para desafio@tfgco.com anexando todos os fontes necessários para roda-lo e instruções de compilação, até dia 28/9.
+Faça a submissão do seu bot enviando um e-mail para challenge@tfgco.com anexando todos os fontes necessários para roda-lo e instruções de compilação, até dia 25/04/2016.
 
 Só aceitaremos um envio por candidato portanto lembre-se de testa-lo bem antes do enviar o e-mail. Serão aceitos outros envios somente em casos excepcionais.
 
 ## Premiação
 
-O vencedor da final da competição vai ganhar 1 iPad!
+Os vencedores da final da competição vão ganhar 1 iPad!
+Os finalistas terão uma chance de serem chamados para trabalhar conosco.
 
 ## Contato
 
-Se encontrar problema, tiver dúvidas ou sugestões, entre em contato através do e-mail: desafio@tfgco.com
+Se encontrar problema, tiver dúvidas ou sugestões, entre em contato através do e-mail: challenge@tfgco.com
 
 Saiba mais sobre a TFG: www.tfgco.com
