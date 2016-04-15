@@ -1,3 +1,18 @@
+## Atenção Participantes:
+
+
+* **Dia 20/04 será rodado um amistoso com todos bots enviados até a data. Dessa forma vocês poderão testar seus algoritmos em um ambiente mais real: contra outros competidores.**
+
+* **Para participar do amistoso basta enviar seus bots para challenge@tfgco.com até o meio-dia do dia 20/04.** 
+
+* As partidas do amistoso serão gravadas e fornecidas somente aos participantes do amistoso.
+
+* Não é necessário participar do amistoso para concorrer ao prêmio.
+
+* A data de entrega final continua sendo 25/04. 
+
+* **Dia 18/04 anunciaremos a metodologia de pontuação e classificação que será utilizada no torneio.**
+
 
 ## Table of Contents
 1. [Sobre Top Asteroids](## Sobre Top Asteroids)
