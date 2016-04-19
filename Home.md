@@ -263,8 +263,8 @@ Para cada grupo, será rodado pelo menos 5 matches para selecionar os melhores b
 
 ## Premiação
 
-Os vencedores da final da competição vão ganhar 1 iPad!
-Os finalistas terão uma chance de serem chamados para trabalhar conosco.
+O primeiro lugar da final da competição ganhará 1 iPad!
+Além disso, isso temos bastante interesse em conversar e conhecer todos os finalistas e competidores de destaques, inclusive sobre oportunidades e carreiras disponíveis dentro da empresa.
 
 ## Contato
 
