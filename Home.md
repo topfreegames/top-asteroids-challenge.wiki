@@ -187,7 +187,7 @@ Utilize o fonte localizado em "Bots/python/stupid_bot.py" como exemplo para impl
 
 De maneira geral a classe BotBase deve ser extendida e o método Process(GameState) implementado. Informações referentes a nave do bot encontram-se no próprio objeto. O método deve retornar uma Action.
 
-Para instalar o bot, execute o jogo e através do menu "Install New Bot" configure o comando "python" com argumento "./caminho/do/script.py"
+Para instalar o bot, execute o jogo e através do menu "Install New Bot" configure o comando "python" com argumento "-u ./caminho/do/script.py"
 
 **ATENÇÃO:**
 _A interface utiliza os pipes std:in, std:out e std:err para realizar a comunicação. Portanto, qualquer  chamada que os utilize pode ocasionar causar erros (puts, System.out, cout, etc...)._
