@@ -1,5 +1,6 @@
 ## Atenção Participantes:
 
+* **A METODOLOGIA DE PONTUAÇÃO FOI ALTERADA! Confira na secção "Sistema de Pontuação" e baixe a nova versão do player que a contem implementada.**
 
 * **Dia 20/04 será rodado um amistoso com todos bots enviados até a data. Dessa forma vocês poderão testar seus algoritmos em um ambiente mais real: contra outros competidores.**
 
@@ -10,8 +11,6 @@
 * Não é necessário participar do amistoso para concorrer ao prêmio.
 
 * A data de entrega final continua sendo 25/04. 
-
-* **Dia 18/04 anunciaremos a metodologia de pontuação e classificação que será utilizada no torneio.**
 
 
 ## Table of Contents
@@ -27,8 +26,9 @@
 10. [Instruções C++](## Instruções C++)
 11. [Built-ins](## Built-ins)
 12. [Submissão](## Submissão)
-13. [Premiação](## Premiação)
-14. [Contato](## Contato)
+13. [Sistema de Pontuação](## Sistema de Pontuação)
+14. [Premiação](## Premiação)
+15. [Contato](## Contato)
 
 ## Sobre Top Asteroids
 
@@ -44,7 +44,7 @@ O pacote inicial contem os executáveis do jogo para Windows, OSX e Linux, e a p
 
 ## Gameplay
 
-Vence a IA que obtiver mais Pontos acumulados durante uma série de partidas. Pontos são obtidos ao destruir outras naves, ou perdidos ao morrer para um asteroid.
+Vence a IA que obtiver mais Pontos acumulados durante uma série de partidas. Pontos são obtidos ao destruir outras naves, ou perdidos ao morrer para um asteroid. Olhar secção "Sistema de Pontuação" para maiores detalhes.
 
 ## Campeonato
 
@@ -241,6 +241,25 @@ O easy somente mira no adversário mais próximo e atira. O average faz o mesmo 
 Faça a submissão do seu bot enviando um e-mail para challenge@tfgco.com anexando todos os fontes necessários para roda-lo e instruções de compilação, até dia 25/04/2016.
 
 Só aceitaremos um envio por candidato portanto lembre-se de testa-lo bem antes do enviar o e-mail. Serão aceitos outros envios somente em casos excepcionais.
+
+## Sistema de Pontuação
+
+**Pontuação das Partidas**
+
+É considerado uma "partida" uma série de Matches com um grupo definido e fixo de bots. Cada match dura até sobrar somente um bot vivo ou até final da contagem do tempo máximo.
+
+A classificação é dada ao final da série de acordo com contagem de pontos. Os pontos são acumulados ao longo dos Matches e podem adquiridos ou perdidos das seguintes formas:
+
+* **+1 Ponto :** Destruir uma nave com um tiro seu.
+* **+1 Ponto :** Por nave inimiga destruída por asteroide.
+* **-1 Ponto :** Ser destruído pelo tiro de um adversário.
+* **-N Pontos :** Ser destruído por um asteroide. Onde N é o número de naves ainda vivas.
+
+**Pontuação do Torneio**
+
+Dependendo do número de competidores, os participantes serão divididos em chaves e um sistema de torneio por chaves será utilizados para selecionar os melhores bots, sempre promovendo pelo menos a metade dos bots com mais pontos de cada grupo para a próxima etapa.
+
+Para cada grupo, será rodado pelo menos 5 matches para selecionar os melhores bots do grupo.
 
 ## Premiação
 
