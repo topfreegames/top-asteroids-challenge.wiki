@@ -1,17 +1,16 @@
 ## Atenção Participantes:
 
-* **A METODOLOGIA DE PONTUAÇÃO FOI ALTERADA! Confira na secção "Sistema de Pontuação" e baixe a nova versão do player que a contem implementada.**
+* A data de entrega final foi alterada para dia sendo 02/05. 
 
-* **Dia 20/04 será rodado um amistoso com todos bots enviados até a data. Dessa forma vocês poderão testar seus algoritmos em um ambiente mais real: contra outros competidores.**
+* **Dia 27/04 será rodado mais um amistoso com todos bots enviados até a data. Dessa forma vocês poderão testar seus algoritmos em um ambiente mais real: contra outros competidores.**
 
-* **Para participar do amistoso basta enviar seus bots para challenge@tfgco.com até o meio-dia do dia 20/04.** 
+* **Para participar do amistoso basta enviar seus bots para challenge@tfgco.com até o meio-dia do dia 27/04.** 
 
 * As partidas do amistoso serão gravadas e fornecidas somente aos participantes do amistoso.
 
 * Não é necessário participar do amistoso para concorrer ao prêmio.
 
-* A data de entrega final continua sendo 25/04. 
-
+* **A METODOLOGIA DE PONTUAÇÃO FOI ALTERADA! Confira na secção "Sistema de Pontuação" e baixe a nova versão do player que a contem implementada.**
 
 ## Table of Contents
 1. [Sobre Top Asteroids](## Sobre Top Asteroids)
@@ -64,7 +63,7 @@ A cada fase os vencedores da fase anterior competirão entre si, seguindo um sis
 
 * Veja o Manual de Gameplay abaixo. Programe seu bot utilizando a interface e exemplos fornecidos no pacote inicial. Use o jogo para testa-lo
 
-* Faça sua submissão pelo e-mail: challenge@tfgco.com até 25/04/2016 às 23H59
+* Faça sua submissão pelo e-mail: challenge@tfgco.com até 02/05/2016 às 23H59
 
 * Atente a data limite de submissão e todas as regras
 
@@ -238,7 +237,7 @@ O easy somente mira no adversário mais próximo e atira. O average faz o mesmo 
 
 ## Submissão
 
-Faça a submissão do seu bot enviando um e-mail para challenge@tfgco.com anexando todos os fontes necessários para roda-lo e instruções de compilação, até dia 25/04/2016.
+Faça a submissão do seu bot enviando um e-mail para challenge@tfgco.com anexando todos os fontes necessários para roda-lo e instruções de compilação, até dia 02/05/2016.
 
 Só aceitaremos um envio por candidato portanto lembre-se de testa-lo bem antes do enviar o e-mail. Serão aceitos outros envios somente em casos excepcionais.
 
