@@ -1,6 +1,6 @@
 ## Atenção Participantes:
 
-* A data de entrega final foi alterada para dia sendo 02/05. 
+* A data de entrega final foi alterada para dia 02/05. 
 
 * **Dia 27/04 será rodado mais um amistoso com todos bots enviados até a data. Dessa forma vocês poderão testar seus algoritmos em um ambiente mais real: contra outros competidores.**
 
