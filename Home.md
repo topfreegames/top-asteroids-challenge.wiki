@@ -4,15 +4,14 @@
 
 * A data de entrega final foi alterada para dia 02/05. 
 
-* **Dia 27/04 será rodado mais um amistoso com todos bots enviados até a data. Dessa forma vocês poderão testar seus algoritmos em um ambiente mais real: contra outros competidores.**
+* Dia 27/04 será rodado mais um amistoso com todos bots enviados até a data. Dessa forma vocês poderão testar seus algoritmos em um ambiente mais real: contra outros competidores.
 
 * **Para participar do amistoso basta enviar seus bots para challenge@tfgco.com até o meio-dia do dia 27/04.** 
 
-* As partidas do amistoso serão gravadas e fornecidas somente aos participantes do amistoso.
+* **O SISTEMA DE FÍSICA FOI ALTERADO! Observar que tempo dentro da simulação agora é independente do real. Tempo dentro da simulação pode ser inferido utilizando-se os ticks (0.05s por tick). Baixe a nova versão do player que contem a alteração implementada.**
 
-* Não é necessário participar do amistoso para concorrer ao prêmio.
+* A METODOLOGIA DE PONTUAÇÃO FOI ALTERADA! Confira na secção "Sistema de Pontuação" e baixe a nova versão do player que a contem implementada.
 
-* **A METODOLOGIA DE PONTUAÇÃO FOI ALTERADA! Confira na secção "Sistema de Pontuação" e baixe a nova versão do player que a contem implementada.**
 
 ## Table of Contents
 1. [Sobre Top Asteroids](## Sobre Top Asteroids)
@@ -101,7 +100,7 @@ Pode se considerar o movimento da nave como inercial, sem atrito e com colisões
 
 Attribute | Value |
 ----------|-------|
-Update Interval | 0.05 s |
+Update Interval | 0.05 s (por tick) |
 Ship Mass | 1 kg |
 Main Thruster Force | 30kg*m/s2 |
 Side Thrusters Force (each) | 15 kg*m/s2 |
@@ -115,6 +114,8 @@ Meteor Speed After Split | 8 m/s |
 Meteor Masses | 9 kg, 3 kg, 1 kg |
 Meteor Radius | 4 m, 2 m, 1 m |
 
+**Observar que tempo dentro da simulação é independente do real. Tempo dentro da simulação pode ser inferido utilizando-se os ticks.**
+
 ## Manual Técnico
 
 Dentro do pacote estamos disponibilizando a interface para implementação dos bots em 3 linguagens diferentes (Python, Java e C++). O participante poderá escolher a linguagem que preferir.
@@ -127,7 +128,7 @@ Contem toda a representação do estado atual da partida.
 Atributos | Tipo | Descrição
 ----------|------|----------
 GameState.timestep | float | Intervalo fixo entre ciclos / ticks do jogo (em segundos)
-GameState.tick | int | Ciclo atual do jogo. Pode pular mais de um valor se bot demorar muito para responder.
+GameState.tick | int | Ciclo atual do jogo. Pode pular mais de um valor se bot demorar muito para responder. Cada tick corresponde a aproximadamente 0.05 s na simulação física.
 GameState.arenaRadius | float | Raio da arena
 GameState.ships | mapa/dict uid:Ship | Dicionário contendo todas naves ativas e presentes no jogo
 GameState.rocks | mapa/dict uid:Rock | Dicionário contendo todas pedras ativas e presentes no jogo
