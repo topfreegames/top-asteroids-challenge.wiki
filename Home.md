@@ -1,18 +1,5 @@
 [View this page in english / Ver página em ingles](Home.en)
 
-## Atenção Participantes:
-
-* A data de entrega final foi alterada para dia 02/05. 
-
-* Dia 27/04 será rodado mais um amistoso com todos bots enviados até a data. Dessa forma vocês poderão testar seus algoritmos em um ambiente mais real: contra outros competidores.
-
-* **Para participar do amistoso basta enviar seus bots para challenge@tfgco.com até o meio-dia do dia 27/04.** 
-
-* **O SISTEMA DE FÍSICA FOI ALTERADO! Observar que tempo dentro da simulação agora é independente do real. Tempo dentro da simulação pode ser inferido utilizando-se os ticks (0.05s por tick). Baixe a nova versão do player que contem a alteração implementada.**
-
-* A METODOLOGIA DE PONTUAÇÃO FOI ALTERADA! Confira na secção "Sistema de Pontuação" e baixe a nova versão do player que a contem implementada.
-
-
 ## Table of Contents
 1. [Sobre Top Asteroids](## Sobre Top Asteroids)
 2. [Gameplay](## Gameplay)
@@ -48,7 +35,7 @@ Vence a IA que obtiver mais Pontos acumulados durante uma série de partidas. Po
 
 ## Campeonato
 
-Ocorrerá um campeonato com premiação de iPads para os primeiros lugares. O participante enviará um bot seu para competir contra os de outros participantes em um sistema de eliminatórias.
+Ocorrerá um campeonato com premiação para os primeiros lugares. O participante enviará um bot seu para competir contra os de outros participantes em um sistema de eliminatórias.
 
 Os participantes serão divididos em grupos de até 8 competidores, com os quais serão realizadas pelo menos 3 rodadas para decidir quais bots avançam de fase.
 
@@ -56,17 +43,13 @@ A cada fase os vencedores da fase anterior competirão entre si, seguindo um sis
 
 ## Como Participar
 
-* Inscreva-se no campeonato pelo site: www.tfgco.com/challenge
-
-* Dê [watch neste repositório] (https://github.com/topfreegames/top-asteroids-challenge/subscription) para receber possíveis notícias e atualizações.
-
 * Clone [este repositório git] (https://github.com/topfreegames/top-asteroids-challenge) (pacote inicial) ou baixe [este zip] (https://github.com/topfreegames/top-asteroids-challenge/archive/master.zip) contendo a última versão. **Fique atento a atualizações**
 
 * Veja o Manual de Gameplay abaixo. Programe seu bot utilizando a interface e exemplos fornecidos no pacote inicial. Use o jogo para testa-lo
 
 * Faça sua submissão pelo e-mail: challenge@tfgco.com até 02/05/2016 às 23H59
 
-* Atente a data limite de submissão e todas as regras
+* Atente a hora limite de submissão e todas as regras
 
 ## Regras
 
@@ -202,11 +185,11 @@ Utilize o projeto (da IDE Eclipse) localizado em "Bots/java/JavaBot" como exempl
 
 É permitida a alteração do pacote "bot_interface" se julgar necessário.
 
-De maneira geral a classe BotBase deve ser extendida e o método Process(GameState) implementado. Informações referentes a nave do bot encontram-se no próprio objeto. O método deve retornar uma Action.
+De maneira geral a classe BotBase deve ser estendida e o método Process(GameState) implementado. Informações referentes a nave do bot encontram-se no próprio objeto. O método deve retornar uma Action.
 
 Para compilar, gere um "Jar Executável" com sua classe bot.
 
-Para instalar o bot, execute o jogo e através do menu "Install New Bot" configure o parametro comando "java", e argumento "-jar ./caminho/do/jar.jar"
+Para instalar o bot, execute o jogo e através do menu "Install New Bot" configure o parâmetro comando "java", e argumento "-jar ./caminho/do/jar.jar"
 
 **ATENÇÃO:**
 _A interface utiliza os pipes std:in, std:out e std:err para realizar a comunicação. Portanto, qualquer  chamada que os utilize pode ocasionar causar erros (puts, System.out, cout, etc...)._
@@ -219,13 +202,13 @@ Os fontes para compilação encontram-se em "Bots/cpp/StupidBot/StupidBot". Util
 
 É permitida a alteração dos fontes "bot_interface.x" e "BotBase.x" se julgar necessário.
 
-De maneira geral a classe BotBase deve ser extendida e o método Process() implementado. Informações referentes a nave do bot encontram-se no atributo *myShip.
+De maneira geral a classe BotBase deve ser estendida e o método Process() implementado. Informações referentes a nave do bot encontram-se no atributo *myShip.
 
-Para configurar a ação utilize os atributos thurst, sideThrustFront, sideThrustBack, shoot.
+Para configurar a ação utilize os atributos thrust, sideThrustFront, sideThrustBack, shoot.
 
 Lembre-se de alterar o main.cpp para carregar sua classe antes de compilar.
 
-Para instalar o bot, execute o jogo e através do menu "Install New Bot" configure o parametro comando "./caminho/ate/executavel"
+Para instalar o bot, execute o jogo e através do menu "Install New Bot" configure o parâmetro comando "./caminho/ate/executavel"
 
 **ATENÇÃO:**
 _A interface utiliza os pipes std:in, std:out e std:err para realizar a comunicação. Portanto, qualquer  chamada que os utilize pode ocasionar causar erros (puts, System.out, cout, etc...)._
@@ -241,8 +224,6 @@ O easy somente mira no adversário mais próximo e atira. O average faz o mesmo 
 ## Submissão
 
 Faça a submissão do seu bot enviando um e-mail para challenge@tfgco.com anexando todos os fontes necessários para roda-lo e instruções de compilação, até dia 02/05/2016.
-
-Só aceitaremos um envio por candidato portanto lembre-se de testa-lo bem antes do enviar o e-mail. Serão aceitos outros envios somente em casos excepcionais.
 
 ## Sistema de Pontuação
 
@@ -265,8 +246,7 @@ Para cada grupo, será rodado pelo menos 5 matches para selecionar os melhores b
 
 ## Premiação
 
-O primeiro lugar da final da competição ganhará 1 iPad!
-Além disso, isso temos bastante interesse em conversar e conhecer todos os finalistas e competidores de destaques, inclusive sobre oportunidades e carreiras disponíveis dentro da empresa.
+O primeiro lugar da final da competição ganhará 3 Nintendo Switches!
 
 ## Contato
 
