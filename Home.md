@@ -1,9 +1,9 @@
 [View this page in english / Ver página em ingles](Home.en)
 
 ## Table of Contents
-1. [Sobre Top Asteroids](## Sobre Top Asteroids)
-2. [Gameplay](## Gameplay)
-3. [Campeonato](## Campeonato)
+1. [Sobre Top Asteroids](#sobre_top_asteroids)
+2. [Gameplay](#gameplay)
+3. [Campeonato](#campeonato)
 4. [Como Participar](## Como Participar)
 5. [Regras](## Regras)
 6. [Manual Gameplay](## Manual Gameplay)
