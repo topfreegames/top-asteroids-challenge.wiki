@@ -212,7 +212,7 @@ Average: same as easy, but also diverts from threats.
 
 ## How to submit your bot
 
-Submit your bot to the challenge by sending it to the form https://goo.gl/forms/h50ITV2x2b5ahDhC3 attaching the unix executable.
+Submit your bot to the challenge by sending it to the form https://goo.gl/forms/h50ITV2x2b5ahDhC3 attaching the unix executable. You have until 1pm to submit your executable!
 
 We’ll only accept one bot per contestant, so test your bot to exhaustion before sending it to us. We’ll only consider your last sent executable on the form.
 
