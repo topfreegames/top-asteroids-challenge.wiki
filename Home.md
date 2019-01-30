@@ -5,7 +5,7 @@
 2. [Gameplay](#gameplay)
 3. [Campeonato](#campeonato)
 4. [Como Participar](#como-participar)
-5. [Regras](## Regras)
+5. [Regras](#regras)
 6. [Manual Gameplay](#manual-gameplay)
 7. [Manual Técnico](#manual-técnico)
 8. [Instruções Python](#instruções-python)
