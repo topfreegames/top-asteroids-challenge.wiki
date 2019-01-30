@@ -1,17 +1,5 @@
 [Ver página em portugues / View page in portuguese](Home)
 
-* Due date was postponed to May 2nd.
-
-* There will be an extra friendly match at April 27th with all the bots sent until then. This will you’ll see how your algorithm perform beforehand against others, giving you the chance to improve it. 
-
-* To enroll in the friendly match all you have to do is send your bot to  challenge@tfgco.com until 12:00 pm of April 27th.
-
-* Friendly matches will be recorded and sent only to those who participate in them.
-
-* You don’t need to participante on the friendly match to compete in the main challenge.
-
-* ** SCORING METHOD CHANGED! Check the “Scoring Method” section below and download the new updated player version. **
-
 ## Table of Contents
 1. [Table of Contents]()
 2. [About Top Asteroids]()
@@ -41,7 +29,7 @@ The game is a multiplayer and competitive version of the classic Asteroids game.
 
 The repo with the starting pack for each contestant is here: https://github.com/topfreegames/top-asteroids-challenge
 
-The starting pack includes all exec files for Windows, OSX and Linex. In the “Bots” folder you’ll get templates to code your own bots.
+The starting pack includes all exec files for Windows, OSX and Linux. In the “Bots” folder you’ll get templates to code your own bots.
 Gameplay
 
 
@@ -49,7 +37,7 @@ The winner AI will be the one that gets the most accumulated points in a series 
 
 ## Championship
 
-A championship will take placê and it’ll award the best players with iPads. Each player must send one - and only one - bot to compete against others, in a qualifying system.
+A championship will take place and it’ll award the best players with Nintendo Switches. Each player must send one - and only one - bot to compete against others, in a qualifying system.
 
 Players will be splitted in groups with up to 8 competidores each, and at least 5 matches per group will take place to decide who’ll progress to the next round.
 
@@ -57,18 +45,13 @@ Each round, the winners of the last round will compete against each other, follo
 
 ## How to compete
 
-* Enroll in the competition through the link: www.tfgco.com/challenge
-
-* Watch this repo to receive news and updates
-
 * Git clone this starting pack or download this zip file that contains the most up to date version. Pay attention as there’ll may be updates to the package.
 
 * Read the Gameplay Instructions below. Code your bot using the interface and templates given in the starting pack. Use the game to test it.
 
-* Submit your bot through the email challenge@tfgco.com until 02/05/2016 at 11:59pm.
+* Submit your bot through the form: https://goo.gl/forms/h50ITV2x2b5ahDhC3 until 1pm.
 
 * Pay close attention to the limit date and all the rules.
-
 
 ## Rules
 
@@ -83,14 +66,14 @@ Each round, the winners of the last round will compete against each other, follo
 * Hammer’s the flow of the matches due to crashes or hangs
 * Read or write files
 * Manipulates processes’ priorities
-* Utilizes any kind of conection other than the given interface
+* Utilizes any kind of connection other than the given interface
 * Teams with other bots
 * Has unreadable or encrypted code
 * Utilizes bad faith to get any kind of advantage
 
 ## Gameplay Guide
 
-The ship control is made through thrusters. The Main Thruster is the most powerfull one, and it send the ship forward or backwards. The Side Thrusters are used to rotate the ship or to send it sideways when activated in a single direction.
+The ship control is made through thrusters. The Main Thruster is the most powerful one, and it send the ship forward or backwards. The Side Thrusters are used to rotate the ship or to send it sideways when activated in a single direction.
 
 The ship’s cannon shoots only forward. It has 3 charging levels, each one more powerful than the latter - although the more powerful it is, the longer it takes to charge it.
 
@@ -117,12 +100,12 @@ Meteor Radius | 4 m, 2 m, 1 m |
 
 ## Technical Guide  
 
-In the starting package you’ll find the interfaces for the bots in three differente programming languages: Python, Java and C++. The contestant may choose that one that best sutis her.
+In the starting package you’ll find the interfaces for the bots in three different programming languages: Python, Java and C++. The contestant may choose that one that best sutis her.
 
 The following entities have similar representations in the 3 programming languages interfaces:
 
 **GameState**
-Contains the matche’s current state.
+Contains the matches current state.
 
 Attribute | Type | Description |
 ----------|------|-------------|
@@ -154,7 +137,7 @@ Attribute | Type | Description |
 ----------|------|-------------|
 Ship.ang |	float |	Direction which the ship’s front is facing 
 Ship.velang |	float |	Ship’s angular speed (per second) 
-Ship.charge |	float |	Laser’s loaded strenght
+Ship.charge |	float |	Laser’s loaded strength
 Ship.score |	int |	Kill score 
 
 **Rock : GameObject only attributes inherited from GameObject**
@@ -173,15 +156,15 @@ Attribute | Type | Description |
 Action.thrust	| float |	[-1, 1]	Main thrust - send the ship forward or backwards 
 Action.sideThrustFront |	float |	[-1, 1]	Front side thrust - sends the front of the ship to the left or to the right. 
 Action.sideThrustBack |	float |	[-1, 1]	Back side thrust - sends the back of the ship to the left or to the right. 
-Action.shoot |	int |	[0, 3]	Commands the ship’s laser gun. 0 = load, N = shoots with N strenght. 
+Action.shoot |	int |	[0, 3]	Commands the ship’s laser gun. 0 = load, N = shoots with N strength. 
 
 ## Python Instructions
 
-Use the source coude located at "Bots/python/stupid_bot.py” as a template to implement your bot.
+Use the source code located at "Bots/python/stupid_bot.py” as a template to implement your bot.
 
 It’s allowed to change the source code “bot_interface.py” if you think it’s necessary.
 
-Overall the BotBase class must be estendeu and the methode Process(GameState) implemented. Information referring to the ship are found in the object itself. The method should return an Action.
+Overall the BotBase class must be estendeu and the method Process(GameState) implemented. Information referring to the ship are found in the object itself. The method should return an Action.
 
 To install the bot, execute the game and through the menu “Install New Bot”, configure the “python” command with the following argument: "-u ./path/to/script.py"
 
@@ -195,7 +178,7 @@ Use the project (from the Eclipse IDE) located at "Bots/java/JavaBot” as a tem
 
 It’s permitem to change the "bot_interface” package if you think it’s necessary.
 
-Overall the BotBase class must be estendeu and the methode Process(GameState) implemented. Information referring to the ship are found in the object itself. The method should return an Action.Para compilar, gere um "Jar Executável" com sua classe bot.
+Overall the BotBase class must be estendeu and the method Process(GameState) implemented. Information referring to the ship are found in the object itself. The method should return an Action.Para compilar, gere um "Jar Executável" com sua classe bot.
 
 To install the bot, execute the game and through the menu “Install New Bot”, configure the “java” command with the following argument: “-jar ./path/to/jar.jar"
 
@@ -230,7 +213,7 @@ Average: same as easy, but also diverts from threats.
 
 ## How to submit your bot
 
-Submit your bot to the challenge by sending it to the email  challenge@tfgco.com attaching all source codes necessary to run and/or compile it, sending along the compilation instructions until May 2nd.
+Submit your bot to the challenge by sending it to the form https://goo.gl/forms/h50ITV2x2b5ahDhC3 attaching the unix executable.
 
 We’ll only accept one bot per contestant, so test your bot to exhaustion before sending it to us. We’ll only consider your last sent email.
 
@@ -248,12 +231,10 @@ The ranks are established by the end of the series of matches, and it follows th
 
 **Challenge scoring**
 
-Contestants  will be devided into groups which will for a bracket system tournament. Each round of matches, the better half in each bracket will join to form the following round.
+Contestants  will be divided into groups which will for a bracket system tournament. Each round of matches, the better half in each bracket will join to form the following round.
 
 At each bracket/group, at least 5 matches will take place to rank the better half of the group to go on.
 
 ## Awards
 
-We’ll award the best bots with one iPad each. The exact number will be defined once the matches start.
-
-Also, we want to meet all of you who enter the Challenge! The main goal is actually to find out who’s out there and want to make awesome games. We’re always after talented people that want to make the best games of the world, and TFG is the best place for you to do this!
+We’ll award the best bots with one Nintendo Switch each. The exact number will be defined once the matches start.
