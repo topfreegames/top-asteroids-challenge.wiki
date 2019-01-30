@@ -4,7 +4,7 @@
 1. [Sobre Top Asteroids](#sobre_top_asteroids)
 2. [Gameplay](#gameplay)
 3. [Campeonato](#campeonato)
-4. [Como Participar](## Como Participar)
+4. [Como Participar](#como_participar)
 5. [Regras](## Regras)
 6. [Manual Gameplay](## Manual Gameplay)
 7. [Manual Técnico](## Manual Técnico)
