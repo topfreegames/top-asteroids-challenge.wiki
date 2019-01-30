@@ -47,7 +47,7 @@ A cada fase os vencedores da fase anterior competirão entre si, seguindo um sis
 
 * Veja o Manual de Gameplay abaixo. Programe seu bot utilizando a interface e exemplos fornecidos no pacote inicial. Use o jogo para testa-lo
 
-* Faça sua submissão pelo e-mail: challenge@tfgco.com até 02/05/2016 às 23H59
+* Faça sua submissão pelo form:
 
 * Atente a hora limite de submissão e todas as regras
 
@@ -223,7 +223,7 @@ O easy somente mira no adversário mais próximo e atira. O average faz o mesmo 
 
 ## Submissão
 
-Faça a submissão do seu bot enviando um e-mail para challenge@tfgco.com anexando todos os fontes necessários para roda-lo e instruções de compilação, até dia 02/05/2016.
+Faça a submissão do seu bot preenchendo o form: https://goo.gl/forms/h50ITV2x2b5ahDhC3
 
 ## Sistema de Pontuação
 
@@ -247,9 +247,5 @@ Para cada grupo, será rodado pelo menos 5 matches para selecionar os melhores b
 ## Premiação
 
 O primeiro lugar da final da competição ganhará 3 Nintendo Switches!
-
-## Contato
-
-Se encontrar problema, tiver dúvidas ou sugestões, entre em contato através do e-mail: challenge@tfgco.com
 
 Saiba mais sobre a TFG: www.tfgco.com
