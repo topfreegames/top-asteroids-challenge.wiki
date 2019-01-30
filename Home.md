@@ -15,7 +15,6 @@
 12. [Submissão](## Submissão)
 13. [Sistema de Pontuação](## Sistema de Pontuação)
 14. [Premiação](## Premiação)
-15. [Contato](## Contato)
 
 ## Sobre Top Asteroids
 
