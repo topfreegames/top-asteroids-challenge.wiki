@@ -42,7 +42,7 @@ A cada fase os vencedores da fase anterior competirão entre si, seguindo um sis
 
 ## Como Participar
 
-* Clone [este repositório git] (https://github.com/topfreegames/top-asteroids-challenge) (pacote inicial) ou baixe [este zip] (https://github.com/topfreegames/top-asteroids-challenge/archive/master.zip) contendo a última versão. **Fique atento a atualizações**
+* Clone [este repositório git](https://github.com/topfreegames/top-asteroids-challenge) (pacote inicial) ou baixe [este zip](https://github.com/topfreegames/top-asteroids-challenge/archive/master.zip) contendo a última versão. **Fique atento a atualizações**
 
 * Veja o Manual de Gameplay abaixo. Programe seu bot utilizando a interface e exemplos fornecidos no pacote inicial. Use o jogo para testa-lo
 
