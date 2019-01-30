@@ -1,20 +1,20 @@
 [View this page in english / Ver página em ingles](Home.en)
 
 ## Table of Contents
-1. [Sobre Top Asteroids](#sobre_top_asteroids)
+1. [Sobre Top Asteroids](#sobre-top-asteroids)
 2. [Gameplay](#gameplay)
 3. [Campeonato](#campeonato)
-4. [Como Participar](#como participar)
+4. [Como Participar](#como-participar)
 5. [Regras](## Regras)
-6. [Manual Gameplay](## Manual Gameplay)
-7. [Manual Técnico](## Manual Técnico)
-8. [Instruções Python](## Instruções Python)
-9. [Instruções Java](## Instruções Java)
-10. [Instruções C++](## Instruções C++)
-11. [Built-ins](## Built-ins)
-12. [Submissão](## Submissão)
-13. [Sistema de Pontuação](## Sistema de Pontuação)
-14. [Premiação](## Premiação)
+6. [Manual Gameplay](#manual-gameplay)
+7. [Manual Técnico](#manual-técnico)
+8. [Instruções Python](#instruções-python)
+9. [Instruções Java](#instruções-java)
+10. [Instruções C++](#instruções-c++)
+11. [Built-ins](#built-ins)
+12. [Submissão](#submissão)
+13. [Sistema de Pontuação](#sistema-de-pontuação)
+14. [Premiação](#premiação)
 
 ## Sobre Top Asteroids
 
