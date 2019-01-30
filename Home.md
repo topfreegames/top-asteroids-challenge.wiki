@@ -222,7 +222,7 @@ O easy somente mira no adversário mais próximo e atira. O average faz o mesmo 
 
 ## Submissão
 
-Faça a submissão do seu bot preenchendo o form: https://goo.gl/forms/h50ITV2x2b5ahDhC3
+Faça a submissão do seu bot preenchendo o form: https://goo.gl/forms/h50ITV2x2b5ahDhC3 pontualmente até às 1pm
 
 ## Sistema de Pontuação
 
