@@ -1,4 +1,4 @@
-[View this page in english / Ver página em ingles](Home.en)
+[View this page in english / Ver página em inglês](Home.en)
 
 ## Table of Contents
 1. [Sobre Top Asteroids](#sobre-top-asteroids)
