@@ -36,7 +36,7 @@ Vence a IA que obtiver mais Pontos acumulados durante uma série de partidas. Po
 
 Ocorrerá um campeonato com premiação para os primeiros lugares. O participante enviará um bot seu para competir contra os de outros participantes em um sistema de eliminatórias.
 
-Os participantes serão divididos em grupos de até 8 competidores, com os quais serão realizadas pelo menos 3 rodadas para decidir quais bots avançam de fase.
+Os participantes serão divididos em grupos de até 8 competidores, com os quais serão realizadas exatamente 3 partidas para decidir quais bots avançam de fase.
 
 A cada fase os vencedores da fase anterior competirão entre si, seguindo um sistema de eliminatórias, até que se encontre o vencedor.
 
@@ -241,7 +241,7 @@ A classificação é dada ao final da série de acordo com contagem de pontos. O
 
 Dependendo do número de competidores, os participantes serão divididos em chaves e um sistema de torneio por chaves será utilizados para selecionar os melhores bots, sempre promovendo pelo menos a metade dos bots com mais pontos de cada grupo para a próxima etapa.
 
-Para cada grupo, será rodado pelo menos 5 matches para selecionar os melhores bots do grupo.
+Para cada grupo, será rodado exatamente 3 partidas para selecionar os melhores bots do grupo.
 
 ## Premiação
 
