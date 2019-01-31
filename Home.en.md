@@ -38,7 +38,7 @@ The winner AI will be the one that gets the most accumulated points in a series 
 
 A championship will take place and it’ll award the best players with Nintendo Switches. Each player must send one - and only one - bot to compete against others, in a qualifying system.
 
-Players will be splitted in groups with up to 8 competidores each, and at least 5 matches per group will take place to decide who’ll progress to the next round.
+Players will be splitted in groups with up to 8 competidores each, and at exactly 3 matches per group will take place to decide who’ll progress to the next round.
 
 Each round, the winners of the last round will compete against each other, following the qualifying system until a winner is found.
 
@@ -220,7 +220,7 @@ We’ll only accept one bot per contestant, so test your bot to exhaustion befor
 
 **Rounds scoring**
 
-A round consists of a series of matches (at least 5) with a fixed and defined group of bots. Each match lasts until there’s only one bot alive, or time runs out.
+A round consists of a series of matches (exactly 3) with a fixed and defined group of bots. Each match lasts until there’s only one bot alive, or time runs out.
 
 The ranks are established by the end of the series of matches, and it follows the scores counting. Points are accumulated through matches following the rules below:
 +1 point : destroying a ship with a shot you fired.
