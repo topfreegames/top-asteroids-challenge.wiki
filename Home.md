@@ -14,7 +14,6 @@
 11. [Built-ins](#built-ins)
 12. [Submissão](#submissão)
 13. [Sistema de Pontuação](#sistema-de-pontuação)
-14. [Premiação](#premiação)
 
 ## Sobre Top Asteroids
 
@@ -242,9 +241,5 @@ A classificação é dada ao final da série de acordo com contagem de pontos. O
 Dependendo do número de competidores, os participantes serão divididos em chaves e um sistema de torneio por chaves será utilizados para selecionar os melhores bots, sempre promovendo pelo menos a metade dos bots com mais pontos de cada grupo para a próxima etapa.
 
 Para cada grupo, será rodado exatamente 3 partidas para selecionar os melhores bots do grupo.
-
-## Premiação
-
-O primeiro lugar da final da competição ganhará 3 Nintendo Switches!
 
 Saiba mais sobre a TFG: www.tfgco.com
