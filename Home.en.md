@@ -46,7 +46,7 @@ Each round, the winners of the last round will compete against each other, follo
 
 * Read the Gameplay Instructions below. Code your bot using the interface and templates given in the starting pack. Use the game to test it.
 
-* Submit your bot through this [form](https://goo.gl/forms/h50ITV2x2b5ahDhC3) until 1pm.
+* Submit your bot through this [form](https://forms.gle/MUoC1J7xUmoWtWLV8) before the deadline previously agreed upon.
 
 * Pay close attention to the limit date and all the rules.
 
