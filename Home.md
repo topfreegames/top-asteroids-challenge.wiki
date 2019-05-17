@@ -45,8 +45,6 @@ A cada fase os vencedores da fase anterior competirão entre si, seguindo um sis
 
 * Veja o Manual de Gameplay abaixo. Programe seu bot utilizando a interface e exemplos fornecidos no pacote inicial. Use o jogo para testa-lo
 
-* Faça sua submissão pelo form:
-
 * Atente a hora limite de submissão e todas as regras
 
 ## Regras
@@ -221,7 +219,7 @@ O easy somente mira no adversário mais próximo e atira. O average faz o mesmo 
 
 ## Submissão
 
-Faça a submissão do seu bot preenchendo o form: https://goo.gl/forms/h50ITV2x2b5ahDhC3 pontualmente até às 1pm
+Envie um arquivo .out para https://forms.gle/MUoC1J7xUmoWtWLV8 no tempo pré combinado com os juízes
 
 ## Sistema de Pontuação
 
