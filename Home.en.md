@@ -15,8 +15,6 @@
 12. [Built-ins](#built-ins)
 13. [How to submit your bot](#how-to-submit-your-bot)
 14. [Scoring Method](#scoring-method)
-15. [Awards](#awards)
-
 
 ## About Top Asteroids
 
@@ -233,7 +231,3 @@ The ranks are established by the end of the series of matches, and it follows th
 Contestants  will be divided into groups which will for a bracket system tournament. Each round of matches, the better half in each bracket will join to form the following round.
 
 At each bracket/group, at least 5 matches will take place to rank the better half of the group to go on.
-
-## Awards
-
-We’ll award the best bots with one Nintendo Switch each. The exact number will be defined once the matches start.
